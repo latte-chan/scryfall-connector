@@ -2,6 +2,10 @@
 
 MCP server that exposes Scryfall (Magic: The Gathering) through simple, typed tools for MCP-compatible clients (Claude Desktop, Cursor, Continue, Zed, etc.). Now includes Commander Spellbook (combo database) integration.
 
+<a href="https://glama.ai/mcp/servers/@latte-chan/scryfall-connector">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/@latte-chan/scryfall-connector/badge" alt="Scryfall Server MCP server" />
+</a>
+
 ## Highlights
 
 - High-level server API via `McpServer` with typed inputs/outputs
@@ -119,7 +123,7 @@ Notes:
   - Input: `{ names: string[], fuzzy?: boolean, limit?: number, offset?: number }`
 
 Notes:
-- CSB’s `card-list-from-text` expects `Content-Type: text/plain` (handled by the tool).
+- CSB's `card-list-from-text` expects `Content-Type: text/plain` (handled by the tool).
 - The `csb_find_combos_by_names` tool benefits from building the index first: run `csb_build_card_index` once per day or set a custom TTL.
 
 ## API Etiquette
@@ -152,7 +156,7 @@ Notes:
 - Events stream (server -> client via EventSource): `GET /sse`
 - Messages endpoint (client -> server): `POST /messages`
 
-Point your MCP client’s SSE transport at these endpoints on your configured host/port.
+Point your MCP client's SSE transport at these endpoints on your configured host/port.
 
 ## Development
 
